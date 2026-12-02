@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scanzy – Privacy Policy &amp; Terms of Service</title>
+<meta name="description" content="Privacy Policy and Terms of Service for Scanzy: QR &amp; Barcode Scanner by MH Lab Studio.">
+<meta name="theme-color" content="#0A0F2E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: calm, plain, complete – a utility app that respects the reader.
+IDEA: the app icon (scanner corners + QR eyes + barcode + cyan scan line) becomes the header mark.
+COLOUR/TYPE: navy band #0A0F2E→#13207A, brand blue #2F6BFF, cyan #22D3EE, magenta #D946EF;
+Plus Jakarta Sans headings, Inter body. Light & dark follow the device.
+LAYOUT: header with logo + tabs; Home / Privacy / Terms views switched by #hash; one readable column.
+*/
+:root{color-scheme:light dark;
+--navy:#0A0F2E;--navy2:#13207A;--blue:#2F6BFF;--cyan:#22D3EE;--mag:#D946EF;
+--bg:light-dark(#F6F7FB,#080B22);--paper:light-dark(#FFFFFF,#10153A);
+--ink:light-dark(#141A33,#E9ECFA);--soft:light-dark(#5A6182,#A9B0D3);
+--line:light-dark(#E4E7F2,#232A5C);--tint:light-dark(#EEF3FF,#151C4A);
+--link:light-dark(#1F55E6,#8FB2FF)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+a{color:var(--link);text-underline-offset:3px}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;line-height:1.15;text-wrap:balance;letter-spacing:-.01em}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;border-radius:8px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;border-radius:8px;z-index:9}
+.skip:focus{left:8px}
+
+/* ---------- header ---------- */
+header{background:linear-gradient(135deg,var(--navy2) 0%,var(--navy) 55%,#1E0F45 100%);color:#fff;position:relative;overflow:hidden}
+header::before,header::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);pointer-events:none}
+header::before{width:340px;height:340px;left:-120px;top:-140px;background:rgba(34,211,238,.22)}
+header::after{width:320px;height:320px;right:-120px;bottom:-160px;background:rgba(217,70,239,.18)}
+.top{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:16px max(5vw,16px);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 22px/1 "Plus Jakarta Sans",sans-serif;margin-right:auto}
+.brand svg{width:40px;height:40px;border-radius:11px;flex:none}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:9px 15px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:rgba(255,255,255,.12)}
+nav a[aria-current=page]{background:#fff;color:var(--navy)}
+.hero{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:clamp(18px,4vw,48px) max(5vw,16px) clamp(30px,5vw,60px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:28px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,48px);margin:0 0 12px}
+.hero p{margin:0;color:#C9D0F2;max-width:48ch;font-size:17px}
+.hero .mark{width:100%;max-width:240px;justify-self:center;filter:drop-shadow(0 18px 40px rgba(47,107,255,.45))}
+@media (prefers-reduced-motion:no-preference){.scan{animation:sweep 2.6s ease-in-out infinite}}
+@keyframes sweep{0%,100%{transform:translateY(-62px)}50%{transform:translateY(62px)}}
+@media (max-width:700px){.hero{grid-template-columns:1fr}.hero .mark{max-width:150px;grid-row:1}}
+
+/* ---------- content ---------- */
+main{max-width:820px;margin:0 auto;padding:clamp(22px,4vw,48px) max(5vw,16px) 56px}
+.view{display:none}.view.on{display:block}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:640px){.cards{grid-template-columns:1fr}}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(20,30,90,.10)}
+.card .ic{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:#fff;margin-bottom:10px}
+.card h2{margin:0 0 6px;font-size:23px}
+.card p{margin:0;color:var(--soft)}
+.facts{margin-top:28px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:20px 22px}
+.facts h2{margin:0 0 10px;font-size:20px}
+.facts ul{margin:0;padding-left:20px}
+.facts li{margin:4px 0}
+
+.doc{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,40px)}
+.doc h1{font-size:clamp(28px,4.2vw,40px);margin:0 0 6px}
+.meta{color:var(--soft);margin:0 0 22px;font-size:15px}
+.summary{background:var(--tint);border-radius:16px;padding:16px 20px;margin:0 0 24px;border-left:4px solid var(--blue)}
+.summary h2{margin:0 0 6px!important;font-size:19px!important}
+.summary ul{margin:0;padding-left:20px}
+.toc{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 26px;padding:0;list-style:none}
+.toc a{display:inline-flex;min-height:36px;align-items:center;padding:4px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-size:14px}
+.toc a:hover{border-color:var(--blue)}
+.doc h2{font-size:22px;margin:32px 0 8px;scroll-margin-top:16px}
+.doc h3{font-size:17px;margin:20px 0 6px}
+.doc ul{padding-left:22px}.doc li{margin:5px 0}
+.doc p,.doc li{overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:15px;display:block;overflow-x:auto}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.note{background:var(--tint);border-radius:14px;padding:14px 18px;margin:14px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:12px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600}
+.btn:hover{filter:brightness(1.08)}
+.top-link{display:inline-block;margin-top:26px;font-size:14px}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer .in{max-width:1040px;margin:0 auto;padding:22px max(5vw,16px);display:flex;gap:10px 20px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:var(--soft)}
+@media print{header,footer,.toc,.top-link{display:none}.view{display:block!important}.doc{border:0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header>
+  <div class="top">
+    <a class="brand" href="#home" aria-label="Scanzy home">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F6BFF"/><stop offset=".6" stop-color="#1E2FC0"/><stop offset="1" stop-color="#2B1B8C"/></linearGradient></defs><rect width="100" height="100" rx="24" fill="url(#g1)"/><g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M20 34V22h12M68 22h12v12M80 66v12H68M32 78H20V66"/></g><g fill="#fff"><rect x="29" y="30" width="16" height="16" rx="5"/><rect x="55" y="30" width="16" height="16" rx="5"/><rect x="29" y="56" width="16" height="16" rx="5"/></g><g fill="#2457E8"><rect x="34" y="35" width="6" height="6" rx="2"/><rect x="60" y="35" width="6" height="6" rx="2"/><rect x="34" y="61" width="6" height="6" rx="2"/></g><g fill="#fff"><rect x="54" y="56" width="3" height="16"/><rect x="59" y="56" width="2" height="16"/><rect x="63" y="56" width="4" height="16"/><rect x="69" y="56" width="2" height="16"/></g><rect x="14" y="49" width="72" height="3" rx="1.5" fill="#22D3EE"/></svg>
+      Scanzy
+    </a>
+    <nav aria-label="Pages">
+      <a href="#home" data-v="home">Home</a>
+      <a href="#privacy" data-v="privacy">Privacy Policy</a>
+      <a href="#terms" data-v="terms">Terms of Service</a>
+    </nav>
+  </div>
+  <div class="hero">
+    <div>
+      <h1 id="hero-title">Privacy &amp; Terms</h1>
+      <p id="hero-text">How Scanzy: QR &amp; Barcode Scanner handles your information, and the rules for using the app – written in plain language.</p>
+    </div>
+    <svg class="mark" viewBox="0 0 200 200" aria-hidden="true">
+      <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F6BFF"/><stop offset=".6" stop-color="#1E2FC0"/><stop offset="1" stop-color="#2B1B8C"/></linearGradient>
+      <clipPath id="c"><rect width="200" height="200" rx="46"/></clipPath></defs>
+      <rect width="200" height="200" rx="46" fill="url(#g2)"/>
+      <g fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"><path d="M38 66V42h24M138 42h24v24M162 134v24h-24M62 158H38v-24"/></g>
+      <g fill="#fff"><rect x="56" y="58" width="34" height="34" rx="10"/><rect x="110" y="58" width="34" height="34" rx="10"/><rect x="56" y="108" width="34" height="34" rx="10"/>
+      <rect x="108" y="108" width="6" height="34"/><rect x="118" y="108" width="3" height="34"/><rect x="125" y="108" width="8" height="34"/><rect x="137" y="108" width="3" height="34"/></g>
+      <rect x="140" y="108" width="5" height="34" fill="#D946EF"/>
+      <g fill="#2457E8"><rect x="66" y="68" width="14" height="14" rx="4"/><rect x="120" y="68" width="14" height="14" rx="4"/><rect x="66" y="118" width="14" height="14" rx="4"/></g>
+      <g clip-path="url(#c)"><g class="scan"><rect x="22" y="98" width="156" height="5" rx="2.5" fill="#22D3EE"/><rect x="22" y="88" width="156" height="24" fill="#22D3EE" opacity=".18"/></g></g>
+    </svg>
+  </div>
+</header>
+
+<main id="content">
+
+<!-- ================================================================ HOME -->
+<section class="view" id="v-home" aria-labelledby="home-h">
+  <h2 id="home-h" style="position:absolute;left:-9999px">Legal documents</h2>
+  <div class="cards">
+    <a class="card" href="#privacy">
+      <div class="ic" style="background:linear-gradient(135deg,#2F6BFF,#2B1B8C)" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg>
+      </div>
+      <h2>Privacy Policy</h2>
+      <p>What data Scanzy uses, why, who it is shared with, and how to delete it.</p>
+    </a>
+    <a class="card" href="#terms">
+      <div class="ic" style="background:linear-gradient(135deg,#22D3EE,#2F6BFF)" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg>
+      </div>
+      <h2>Terms of Service</h2>
+      <p>The rules for using Scanzy, the scanner, the code creator and the AI features.</p>
+    </a>
+  </div>
+  <div class="facts">
+    <h2>Scanzy at a glance</h2>
+    <ul>
+      <li>Codes are read <strong>on your phone</strong>. Camera pictures are never uploaded.</li>
+      <li>No account is needed. If you sign in, your history and settings are backed up to your account.</li>
+      <li>We never sell your personal data.</li>
+      <li>The app shows ads from Google AdMob. You can change your ad consent choice at any time.</li>
+      <li>You can delete your data at any time: <a href="#delete-data">see how</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================================================================ PRIVACY -->
+<section class="view" id="v-privacy" aria-labelledby="privacy-h">
+<article class="doc">
+  <h1 id="privacy-h">Privacy Policy</h1>
+  <p class="meta">Effective date: 2 December 2026 · App: Scanzy: QR &amp; Barcode Scanner (Android package com.mhlabstudio.scanflow) · Developer: MH Lab Studio</p>
+
+  <div class="summary">
+    <h2>The short version</h2>
+    <ul>
+      <li>QR codes and barcodes are decoded on your device. We do not receive your camera images.</li>
+      <li>Your scan history stays on your phone unless you sign in, in which case it is synced to your private account so you can restore it.</li>
+      <li>AI Insights is optional. Only when you tap it, the scanned text is sent to Google’s Gemini service to create the answer.</li>
+      <li>Ads are provided by Google AdMob, which may use your device’s advertising ID according to your consent choice.</li>
+      <li>We do not sell personal data, and you can delete your data at any time.</li>
+    </ul>
+  </div>
+
+  <ul class="toc" aria-label="Sections">
+    <li><a href="#p-who">Who we are</a></li>
+    <li><a href="#p-collect">Data we use</a></li>
+    <li><a href="#p-perm">Permissions</a></li>
+    <li><a href="#p-third">Third parties</a></li>
+    <li><a href="#p-ads">Ads &amp; consent</a></li>
+    <li><a href="#p-ai">AI Insights</a></li>
+    <li><a href="#p-keep">Retention</a></li>
+    <li><a href="#delete-data">Delete your data</a></li>
+    <li><a href="#p-security">Security</a></li>
+    <li><a href="#p-children">Children</a></li>
+    <li><a href="#p-rights">Your rights</a></li>
+    <li><a href="#p-changes">Changes</a></li>
+    <li><a href="#p-contact">Contact</a></li>
+  </ul>
+
+  <h2 id="p-who">1. Who we are</h2>
+  <p>Scanzy is developed and published by <strong>MH Lab Studio</strong> (Mudassar Hussain), Pakistan (“we”, “us”). This policy explains how the Scanzy Android app (“the app”) handles information. If you have any question, write to <a href="mailto:mudassarhussain4797@gmail.com">mudassarhussain4797@gmail.com</a>.</p>
+
+  <h2 id="p-collect">2. Information the app uses</h2>
+  <table>
+    <thead><tr><th>Information</th><th>Why it is used</th><th>Where it goes</th></tr></thead>
+    <tbody>
+      <tr><td>Camera preview</td><td>To find and read QR codes and barcodes.</td><td>Processed only on your device. Never stored or uploaded by us.</td></tr>
+      <tr><td>Images you pick from your gallery</td><td>To read a code from a photo or screenshot.</td><td>Processed on your device. Not uploaded.</td></tr>
+      <tr><td>Scan &amp; creation history (code content, type, format, date, favourites, names you give)</td><td>To show your History and Favourites.</td><td>Saved on your device. Synced to your account in Google Firebase (Cloud Firestore) <em>only if you sign in</em>.</td></tr>
+      <tr><td>App settings (theme, colour, language, sound, search engine, etc.)</td><td>To remember your preferences.</td><td>On your device; synced to your account if you sign in.</td></tr>
+      <tr><td>Account details: name, email address, profile photo, user ID</td><td>To sign you in (Google or email &amp; password) and back up your data.</td><td>Google Firebase Authentication; a profile photo you upload is stored in Firebase Storage.</td></tr>
+      <tr><td>Scanned content you send to AI Insights</td><td>To generate the explanation or answer you asked for.</td><td>Sent to Google (Gemini via Firebase AI Logic) only when you tap AI Insights or ask a question.</td></tr>
+      <tr><td>Advertising ID, IP address, approximate location derived from IP, device &amp; app information, ad interactions</td><td>To show ads, limit how often they appear, measure them and prevent fraud.</td><td>Google AdMob (see section 5).</td></tr>
+      <tr><td>App integrity tokens</td><td>To make sure requests to our AI and cloud features come from the genuine app.</td><td>Google Firebase App Check / Play Integrity.</td></tr>
+      <tr><td>Small local values (number of scans, whether we already asked for a rating, unlocked styles)</td><td>To show the rating request at the right time and remember styles you unlocked.</td><td>Only on your device.</td></tr>
+    </tbody>
+  </table>
+  <p>We do not collect your contacts, calendar, precise location, SMS or call logs. We do not run our own analytics servers.</p>
+
+  <h2 id="p-perm">3. Permissions</h2>
+  <ul>
+    <li><strong>Camera</strong> – to scan codes. You can deny it and still scan from images.</li>
+    <li><strong>Photos / media</strong> – to scan a code from an image and to save codes you create to your gallery.</li>
+    <li><strong>Contacts and calendar (only when you ask)</strong> – when you choose to save a scanned contact card or event, the app may ask for permission to add that one item to your contacts or calendar. We never upload, read for our own use, or share your contacts or events.</li>
+    <li><strong>Internet</strong> – for sign-in, sync, AI Insights, opening links and ads.</li>
+    <li><strong>Vibration</strong> – for scan feedback.</li>
+  </ul>
+
+  <h2 id="p-third">4. Third-party services</h2>
+  <p>The app uses these services, each with its own privacy policy:</p>
+  <ul>
+    <li>Google Firebase (Authentication, Cloud Firestore, Storage, App Check, AI Logic) – <a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a></li>
+    <li>Google AdMob and the User Messaging Platform – <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a></li>
+    <li>Google ML Kit (on-device barcode reading) – <a href="https://developers.google.com/ml-kit/terms" rel="noopener">developers.google.com/ml-kit/terms</a></li>
+    <li>Google Play In-App Review – <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></li>
+  </ul>
+  <p>We do not sell, rent or trade your personal data. We share data with the providers above only so they can deliver their service to the app, or when required by law.</p>
+
+  <h2 id="p-ads">5. Advertising and your consent</h2>
+  <p>Scanzy is free and is supported by ads from Google AdMob (banners, occasional full-screen ads after you finish an action, and optional reward videos that unlock design styles for 24 hours). AdMob may use your device’s advertising ID and similar information to show and measure ads.</p>
+  <ul>
+    <li>In the European Economic Area, the UK and Switzerland, and where else required, the app asks for your consent through Google’s consent form before personalised ads are shown. You can change your choice later from the app’s settings (privacy options), when available in your region.</li>
+    <li>You can reset or delete your advertising ID, or opt out of personalised ads, in your phone’s <em>Settings → Google → Ads</em> (or <em>Settings → Privacy → Ads</em>).</li>
+    <li>We do not show ads designed for children and we never use your scan content for advertising.</li>
+  </ul>
+
+  <h2 id="p-ai">6. AI Insights</h2>
+  <p>AI Insights is optional. When you tap it (or type a question), the app sends the scanned text, its type and format, and your app language to Google’s Gemini model through Firebase AI Logic, and shows the answer. Images are not sent. Do not use AI Insights on content you consider private, such as passwords or personal documents. Google processes these requests under its own terms; see <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">ai.google.dev/gemini-api/terms</a>.</p>
+
+  <h2 id="p-keep">7. How long we keep data</h2>
+  <ul>
+    <li>Data on your device stays until you delete it in the app, clear the app’s data, or uninstall the app.</li>
+    <li>Account data (history, settings, profile) is kept while your account exists and is deleted when you delete your account or ask us to delete it.</li>
+    <li>Advertising and service providers keep data according to their own policies.</li>
+  </ul>
+
+  <h2 id="delete-data">8. How to delete your data</h2>
+  <div class="note">
+    <p style="margin:0 0 8px"><strong>In the app:</strong></p>
+    <ul style="margin:0">
+      <li>Delete single items or everything in <em>History</em> and <em>Favorites</em>.</li>
+      <li>Signed in? Open the account screen and choose <em>Delete Account</em> to remove your account, cloud history, settings and profile photo.</li>
+      <li>Uninstalling the app removes all data stored on your device.</li>
+    </ul>
+  </div>
+  <p><strong>By email:</strong> if you cannot use the app, send a request from the email address of your account to <a href="mailto:mudassarhussain4797@gmail.com?subject=Scanzy%20-%20Delete%20my%20account%20and%20data">mudassarhussain4797@gmail.com</a> with the subject “Scanzy – Delete my account and data”. We will delete your account and all associated cloud data within 30 days and confirm by email. Nothing is kept except what the law requires.</p>
+  <p><a class="btn" href="mailto:mudassarhussain4797@gmail.com?subject=Scanzy%20-%20Delete%20my%20account%20and%20data">Request data deletion</a></p>
+
+  <h2 id="p-security">9. Security</h2>
+  <p>Data sent between the app and Google’s services is encrypted in transit (HTTPS/TLS). Cloud data is protected by Firebase security rules so that only your signed-in account can read it, and App Check blocks unofficial copies of the app. No method is 100% secure, but we work to protect your information.</p>
+
+  <h2 id="p-children">10. Children</h2>
+  <p>Scanzy is a general utility app and is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has given us personal information, contact us and we will delete it.</p>
+
+  <h2 id="p-rights">11. Your rights</h2>
+  <p>Depending on where you live (for example under the GDPR or US state privacy laws), you may have the right to access, correct, delete or receive a copy of your personal data, and to object to or restrict some processing. To use these rights, contact us at the email below. We will reply within 30 days.</p>
+
+  <h2 id="p-changes">12. Changes to this policy</h2>
+  <p>We may update this policy when the app changes. The new version will be posted on this page with a new effective date. If the changes are important, we will also tell you in the app.</p>
+
+  <h2 id="p-contact">13. Contact</h2>
+  <p>MH Lab Studio – Mudassar Hussain, Pakistan<br>Email: <a href="mailto:mudassarhussain4797@gmail.com">mudassarhussain4797@gmail.com</a></p>
+
+  <a class="top-link" href="#privacy">↑ Back to top</a>
+</article>
+</section>
+
+<!-- ================================================================ TERMS -->
+<section class="view" id="v-terms" aria-labelledby="terms-h">
+<article class="doc">
+  <h1 id="terms-h">Terms of Service</h1>
+  <p class="meta">Effective date: 2 December 2026 · App: Scanzy: QR &amp; Barcode Scanner · Developer: MH Lab Studio</p>
+
+  <div class="summary">
+    <h2>The short version</h2>
+    <ul>
+      <li>Scanzy is free to use for personal and business purposes.</li>
+      <li>Always check a link before you open it – a code can lead anywhere, and we cannot guarantee that it is safe.</li>
+      <li>You are responsible for the codes you create and how you use them.</li>
+      <li>AI answers can be wrong; use them as help, not as facts.</li>
+    </ul>
+  </div>
+
+  <ul class="toc" aria-label="Sections">
+    <li><a href="#t-accept">Acceptance</a></li>
+    <li><a href="#t-license">Licence</a></li>
+    <li><a href="#t-scan">Scanned content</a></li>
+    <li><a href="#t-create">Codes you create</a></li>
+    <li><a href="#t-ai">AI Insights</a></li>
+    <li><a href="#t-account">Accounts</a></li>
+    <li><a href="#t-ads">Ads &amp; rewards</a></li>
+    <li><a href="#t-use">Acceptable use</a></li>
+    <li><a href="#t-ip">Ownership</a></li>
+    <li><a href="#t-third">Third parties</a></li>
+    <li><a href="#t-warranty">Disclaimer</a></li>
+    <li><a href="#t-liability">Liability</a></li>
+    <li><a href="#t-end">Termination</a></li>
+    <li><a href="#t-law">Governing law</a></li>
+    <li><a href="#t-contact">Contact</a></li>
+  </ul>
+
+  <h2 id="t-accept">1. Acceptance of these terms</h2>
+  <p>By downloading or using Scanzy (“the app”), you agree to these Terms of Service and to our <a href="#privacy">Privacy Policy</a>. If you do not agree, please do not use the app. If you use the app on behalf of a company, you confirm that you may accept these terms for it.</p>
+
+  <h2 id="t-license">2. Licence to use the app</h2>
+  <p>MH Lab Studio gives you a personal, non-exclusive, non-transferable, revocable licence to install and use the app on devices you own or control, according to these terms and Google Play’s terms. You may not copy, sell, rent, modify, reverse-engineer or redistribute the app, except where the law allows it.</p>
+
+  <h2 id="t-scan">3. Scanned content and links</h2>
+  <ul>
+    <li>QR codes and barcodes may contain links, payment details, Wi-Fi passwords, contacts or other data created by third parties. We do not control or check this content.</li>
+    <li>Before opening a link, paying, connecting to a network or saving information, check that you trust the source. If you turn on “Open URLs Automatically”, links open without this check – use it carefully.</li>
+    <li>Product barcodes do not prove that a product is genuine, and information found through web searches comes from third parties.</li>
+    <li>We are not responsible for websites, payments, files or apps that a scanned code leads to.</li>
+  </ul>
+
+  <h2 id="t-create">4. Codes you create</h2>
+  <p>You can create QR codes and barcodes with your own text, links, logos and designs. You are responsible for that content and must have the right to use any logo or material you add. Do not create codes that lead to illegal, harmful, deceptive or infringing content. Always test a printed code before using it widely; we are not responsible for codes that are printed too small, with low contrast or with damaged designs.</p>
+
+  <h2 id="t-ai">5. AI Insights</h2>
+  <p>AI Insights uses Google’s Gemini models to explain scanned content. AI answers may be incomplete, out of date or wrong, and they are not professional, legal, financial, medical or security advice. Do not rely on them alone for important decisions. Do not send passwords or private information to AI Insights. We may limit, change or stop the AI feature at any time.</p>
+
+  <h2 id="t-account">6. Accounts</h2>
+  <p>An account is optional and is used to back up your history and settings. Keep your sign-in details safe; you are responsible for activity on your account. You can delete your account at any time as explained in the <a href="#delete-data">Privacy Policy</a>.</p>
+
+  <h2 id="t-ads">7. Ads and reward unlocks</h2>
+  <p>The app is free and shows ads. Some design styles can be unlocked for 24 hours by watching a reward video. Rewards have no money value, cannot be transferred, and may be unavailable when no ad can be loaded (in that case a short free unlock may be given). Clicking ads in a fake or automated way is not allowed.</p>
+
+  <h2 id="t-use">8. Acceptable use</h2>
+  <p>You agree not to use the app to:</p>
+  <ul>
+    <li>break any law or the rights of others, including privacy and intellectual-property rights;</li>
+    <li>create or spread codes for phishing, malware, scams or fraud;</li>
+    <li>attack, overload or try to get unauthorised access to the app, our cloud services or other users’ data;</li>
+    <li>misuse the AI feature to create harmful or illegal content.</li>
+  </ul>
+
+  <h2 id="t-ip">9. Ownership</h2>
+  <p>The app, its name, logo, design, code and templates belong to MH Lab Studio or its licensors. “QR Code” is a registered trademark of DENSO WAVE INCORPORATED. Other names and logos belong to their owners. You keep ownership of the content you put into codes you create.</p>
+
+  <h2 id="t-third">10. Third-party services</h2>
+  <p>The app uses services from Google (Firebase, AdMob, ML Kit, Gemini, Google Play). Your use of these features is also subject to their terms. We are not responsible for their availability or behaviour.</p>
+
+  <h2 id="t-warranty">11. Disclaimer</h2>
+  <p>The app is provided “as is” and “as available”. To the extent the law allows, we make no promise that it will always work, be error-free, read every code, or that scan results, search results or AI answers will be accurate. Some features need an internet connection or a compatible camera.</p>
+
+  <h2 id="t-liability">12. Limitation of liability</h2>
+  <p>To the extent the law allows, MH Lab Studio will not be liable for indirect, incidental or consequential losses, or for loss of data, money or profits, arising from your use of the app or of content reached through scanned codes. Nothing in these terms limits rights you have under consumer laws that cannot be excluded.</p>
+
+  <h2 id="t-end">13. Changes and termination</h2>
+  <p>We may update the app or these terms. The new terms will be posted on this page with a new effective date; continuing to use the app means you accept them. You can stop using the app at any time by uninstalling it. We may suspend access to cloud features for anyone who breaks these terms.</p>
+
+  <h2 id="t-law">14. Governing law</h2>
+  <p>These terms are governed by the laws of Pakistan, without affecting mandatory consumer-protection rules of the country where you live.</p>
+
+  <h2 id="t-contact">15. Contact</h2>
+  <p>MH Lab Studio – Mudassar Hussain, Pakistan<br>Email: <a href="mailto:mudassarhussain4797@gmail.com">mudassarhussain4797@gmail.com</a></p>
+
+  <a class="top-link" href="#terms">↑ Back to top</a>
+</article>
+</section>
+
+</main>
+
+<footer>
+  <div class="in">
+    <span>© 2026 MH Lab Studio · Scanzy: QR &amp; Barcode Scanner</span>
+    <span><a href="#privacy">Privacy Policy</a> · <a href="#terms">Terms of Service</a> · <a href="#delete-data">Delete data</a> · <a href="mailto:mudassarhussain4797@gmail.com">Contact</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var views={home:'v-home',privacy:'v-privacy',terms:'v-terms'};
+  var hero={
+    home:['Privacy & Terms','How Scanzy: QR & Barcode Scanner handles your information, and the rules for using the app – written in plain language.'],
+    privacy:['Privacy Policy','What Scanzy uses, why, who it is shared with, and how you can delete it.'],
+    terms:['Terms of Service','The rules for using the scanner, the code creator, accounts and AI Insights.']
+  };
+  // which view owns a section id (e.g. #delete-data → privacy)
+  function owner(id){
+    if(views[id])return id;
+    var el=document.getElementById(id);
+    if(!el)return 'home';
+    var v=el.closest('.view');
+    return v?v.id.replace('v-',''):'home';
+  }
+  function show(){
+    var id=(location.hash||'#home').slice(1)||'home';
+    var v=owner(id);
+    Object.keys(views).forEach(function(k){
+      document.getElementById(views[k]).classList.toggle('on',k===v);
+    });
+    document.querySelectorAll('nav a').forEach(function(a){
+      if(a.dataset.v===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+    });
+    document.getElementById('hero-title').textContent=hero[v][0];
+    document.getElementById('hero-text').textContent=hero[v][1];
+    document.title=(v==='home'?'Scanzy – Privacy Policy & Terms of Service':'Scanzy – '+hero[v][0]);
+    if(views[id]){window.scrollTo({top:0,behavior:'instant'});return;}
+    var t=document.getElementById(id);
+    if(!t)return;
+    var go=function(){requestAnimationFrame(function(){t.scrollIntoView({behavior:'instant',block:'start'});});};
+    go();
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);
+  }
+  window.addEventListener('hashchange',show);
+  show();
+})();
+</script>
+</body>
+</html>
